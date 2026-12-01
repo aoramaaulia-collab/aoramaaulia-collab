@@ -41,10 +41,3 @@ I find the problem hidden behind the obvious explanation and turn it into a deci
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-### 📌 Highlights
-- 💳 **[Credit Risk Scoring](https://github.com/aoramaaulia-collab/home-credit-credit-risk)**: a 3-zone credit policy cut simulated expected loss by **53.7%** while approving ~80% of applications <sub>(virtual internship, public data)</sub>
-- 🏗️ **[Order & Payment Data Warehouse](https://github.com/aoramaaulia-collab/order-payment-warehouse)**: PostgreSQL star schema with **21 quality gates** and 57 automated tests <sub>(public Olist data)</sub>
-- 🚕 **[NYC Demand Forecasting](https://github.com/aoramaaulia-collab/NYC-Ride-Hailing-Demand-Forecasting)**: forecast misses cut from **28 to 16 per 100 trips** on 589M trips <sub>(public data)</sub>
-
-➡️ All projects: **[auliaaorama-porto.netlify.app](https://auliaaorama-porto.netlify.app)**
