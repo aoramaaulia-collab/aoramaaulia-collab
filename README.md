@@ -1,5 +1,3 @@
-# Aulia-Aorama
-
 <h1 align="center">Hi, I'm Aulia Aorama 👋</h1>
 <h3 align="center">Data Analyst · Data Science · Data Engineering</h3>
 
