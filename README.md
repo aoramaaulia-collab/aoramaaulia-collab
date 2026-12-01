@@ -48,9 +48,3 @@ I find the problem hidden behind the obvious explanation and turn it into a deci
 - 🚕 **[NYC Demand Forecasting](https://github.com/aoramaaulia-collab/NYC-Ride-Hailing-Demand-Forecasting)**: forecast misses cut from **28 to 16 per 100 trips** on 589M trips <sub>(public data)</sub>
 
 ➡️ All projects: **[auliaaorama-porto.netlify.app](https://auliaaorama-porto.netlify.app)**
-
-### 📊 GitHub Stats
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aoramaaulia-collab&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aoramaaulia-collab&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
